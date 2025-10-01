@@ -36,7 +36,7 @@ function HomePage() {
 function App() {
   return (
     <AppProvider>
-      <Router>
+      <Router basename="/First-issue-finder">
         <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
           <Routes>
             <Route path="/" element={<HomePage />} />
